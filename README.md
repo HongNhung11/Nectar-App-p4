@@ -1,11 +1,11 @@
-# Sample Snack app
+- Search
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/6eb07f5e-231a-4a46-8235-94638eb8cb63" />
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+- Filter
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/b90827ea-1d14-4e19-bf43-b25bdc000dea" />
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+- MyCart
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/88f77028-b10c-45f7-9ae0-e19389f35553" />
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
-
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+- Favorites
+<img width="870" height="1883" alt="image" src="https://github.com/user-attachments/assets/1e2d4c2f-706f-4475-a634-c9c7dbf9ff72" />
